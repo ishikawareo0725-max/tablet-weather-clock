@@ -1,0 +1,8 @@
+{
+  "name": "天気付きデジタル時計",
+  "short_name": "時計",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#000000",
+  "theme_color": "#000000"
+}
